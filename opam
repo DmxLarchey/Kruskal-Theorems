@@ -6,7 +6,7 @@ description: """
    and Kruskal's theorem (for rose trees), depending on how these datatypes are implemented. Also,
    Vazsonyi's conjecture to illustrate the expressive power of Kruskal's and Higman's theorem.
 """
-version: "2.2"
+version: "2.3"
 maintainer: ["Dominique Larchey-Wendling (https://github.com/DmxLarchey)"] 
 authors: "Dominique Larchey-Wendling (https://github.com/DmxLarchey)"
 license: "MPL-2.0"
